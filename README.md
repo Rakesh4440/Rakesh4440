@@ -14,8 +14,6 @@
 
 ---
 
-<img align="right" alt="coding" width="380" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
-
 ### 🧑‍💻 About Me
 
 - 🎓 **B.E. Computer Science & Engineering** student, Bengaluru, Karnataka
@@ -25,7 +23,9 @@
 - 💼 **Open to** full-time Software Engineer / AI Engineer roles — can join immediately
 - ⚡ Motto: `while(alive) { learn(); build(); repeat(); }`
 
-<br clear="right"/>
+<p align="center">
+  <img alt="coding" width="350" src="https://user-images.githubusercontent.com/55389276/140866485-8fb1c876-9a8f-4d6a-98dc-08c4981eaf70.gif">
+</p>
 
 ---
 
@@ -81,11 +81,6 @@
 ---
 
 ### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rakesh4440&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rakesh4440&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Rakesh4440&theme=tokyonight&hide_border=true" alt="GitHub streak" />
